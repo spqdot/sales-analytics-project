@@ -1,0 +1,7 @@
+OrderID,Customer,Product,Price,Quantity,OrderDate
+1,Alice,Laptop,1200,2,2026-01-10
+2,Bob,Phone,800,3,2026-01-11
+3,Alice,Tablet,400,1,2026-01-12
+4,David,Laptop,1200,1,2026-01-13
+5,Bob,Tablet,400,2,2026-01-14
+6,Emma,Phone,800,1,2026-01-15
